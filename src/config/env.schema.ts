@@ -73,6 +73,7 @@ export const envSchema = z
     CHUNK_MAX_CHARS: positiveInt(1500),
     MAX_MESSAGES: positiveInt(10),
     MAX_MESSAGE_CHARS: positiveInt(2000),
+    MAX_QUESTION_CHARS: positiveInt(500),
     REQUEST_TIMEOUT_MS: positiveInt(60000),
     FIRST_TOKEN_TIMEOUT_MS: positiveInt(15000),
     ANTHROPIC_MAX_RETRIES: z.coerce.number().int().min(0).max(5).default(2),

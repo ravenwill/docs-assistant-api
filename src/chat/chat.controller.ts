@@ -23,6 +23,7 @@ export class ChatController {
       buildChatRequestSchema({
         maxMessages: config.MAX_MESSAGES,
         maxMessageChars: config.MAX_MESSAGE_CHARS,
+        maxQuestionChars: config.MAX_QUESTION_CHARS,
       }),
     );
   }

@@ -39,16 +39,27 @@ describe('POST /api/chat request validation (e2e)', () => {
     expect(Array.isArray(res.body.error.details)).toBe(true);
   });
 
-  it('rejects an oversized message with a readable, value-free message', async () => {
+  it('rejects an over-long question (AC-1.5) with a readable, value-free message', async () => {
     const res = await post({
       messages: [
         { role: 'user', content: 'ok' },
         { role: 'assistant', content: 'ok' },
-        { role: 'user', content: 'a'.repeat(2001) },
+        { role: 'user', content: 'a'.repeat(501) },
       ],
     }).expect(400);
-    expect(res.body.error.message).toBe('messages[2].content must be at most 2000 characters.');
+    expect(res.body.error.message).toBe('messages[2].content must be at most 500 characters.');
     expect(res.body.error.details).toEqual([{ path: 'messages.2.content', issue: 'too_big' }]);
+  });
+
+  it('rejects an assistant history message over 2000 characters', async () => {
+    const res = await post({
+      messages: [
+        { role: 'user', content: 'ok' },
+        { role: 'assistant', content: 'a'.repeat(2001) },
+        { role: 'user', content: 'ok' },
+      ],
+    }).expect(400);
+    expect(res.body.error.message).toBe('messages[1].content must be at most 2000 characters.');
   });
 
   it('rejects malformed JSON with 400 invalid_request', async () => {
@@ -79,6 +90,12 @@ describe('POST /api/chat request validation (e2e)', () => {
   });
 
   it('accepts the maximum allowed message length', async () => {
-    await post({ messages: [{ role: 'user', content: 'a'.repeat(2000) }] }).expect(200);
+    await post({
+      messages: [
+        { role: 'user', content: 'ok' },
+        { role: 'assistant', content: 'a'.repeat(2000) },
+        { role: 'user', content: 'a'.repeat(500) },
+      ],
+    }).expect(200);
   });
 });

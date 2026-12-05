@@ -13,7 +13,7 @@ LLM features have variable per-request cost. A public demo with a real key can b
 - `cost = (input * inputPrice + output * outputPrice + cacheRead * cacheReadPrice + cacheCreation * cacheWritePrice) / 1_000_000`, rounded to 6 decimals, flagged `costEstimated: true` (not billing data).
 - Reported to the client in the `usage` SSE event for every answered or refused request, and logged as structured fields (`requestId`, model, tokens, cost, latency, finish reason) without prompt content.
 - Budget: `UsageTracker` accumulates estimated spend per UTC day in memory; at `DAILY_BUDGET_USD` new chat requests get 429 `budget_exceeded` with `Retry-After` to midnight UTC. In-flight requests finish. Restart resets the counter (documented limitation; persistent storage is future work).
-- Cost levers: `CLAUDE_MAX_OUTPUT_TOKENS`, `RETRIEVAL_TOP_K`, `CHUNK_MAX_CHARS`, max 10 history messages of 2000 characters, the retrieval gate that skips the model for uncovered questions, and prompt caching on the static system prompt (cache tokens are tracked; the benefit is reported honestly even if small because retrieved documents vary).
+- Cost levers: `CLAUDE_MAX_OUTPUT_TOKENS`, `RETRIEVAL_TOP_K`, `CHUNK_MAX_CHARS`, max 10 history messages (user messages 500 characters, assistant messages 2000), the retrieval gate that skips the model for uncovered questions, and prompt caching on the static system prompt (cache tokens are tracked; the benefit is reported honestly even if small because retrieved documents vary).
 - Eval runs report their own total cost and stop at `EVAL_MAX_USD`.
 - The web app shows tokens and cost per answer, labelled estimated.
 
