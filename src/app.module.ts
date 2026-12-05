@@ -8,6 +8,8 @@ import { AppConfigModule } from './config/config.module.js';
 import type { AppConfig } from './config/env.schema.js';
 import { APP_CONFIG } from './config/tokens.js';
 import { HealthModule } from './health/health.module.js';
+import { RetrievalModule } from './retrieval/retrieval.module.js';
+import { SourcesModule } from './sources/sources.module.js';
 
 @Module({
   imports: [
@@ -43,7 +45,9 @@ import { HealthModule } from './health/health.module.js';
         },
       }),
     }),
+    RetrievalModule,
     HealthModule,
+    SourcesModule,
     ChatModule,
   ],
 })

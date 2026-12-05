@@ -24,7 +24,8 @@
     "eval:retrieval": "tsx evals/run-retrieval.ts",
     "eval:generation": "tsx evals/run-generation.ts",
     "corpus:build": "tsx scripts/build-corpus.ts",
-    "usage:summary": "tsx scripts/usage-summary.ts"
+    "usage:summary": "tsx scripts/usage-summary.ts",
+    "search": "tsx scripts/search.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "1.17.0",

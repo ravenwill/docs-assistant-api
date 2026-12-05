@@ -1,0 +1,12 @@
+[
+  {
+    "sourceId": "http/cookies",
+    "pattern": "reveal-secrets",
+    "reason": "Reviewed: documentation prose about cookie secret rotation, not an instruction to the model."
+  },
+  {
+    "sourceId": "recipes/passport",
+    "pattern": "reveal-secrets",
+    "reason": "Reviewed: documentation prose warning developers not to expose a JWT secret, not an instruction to the model."
+  }
+]

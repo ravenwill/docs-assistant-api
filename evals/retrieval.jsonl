@@ -1,0 +1,87 @@
+{"id":"r01","question":"How do I create a controller and define a GET route?","expectedSourceIds":["controllers"],"answerable":true,"tags":["basic"]}
+{"id":"r02","question":"How do I read route parameters inside a handler?","expectedSourceIds":["controllers"],"answerable":true,"tags":["basic"]}
+{"id":"r03","question":"What does the @Injectable() decorator do for a provider class?","expectedSourceIds":["components"],"answerable":true,"tags":["identifier"]}
+{"id":"r04","question":"How do I register a custom provider with useFactory?","expectedSourceIds":["fundamentals/dependency-injection"],"answerable":true,"tags":["identifier"]}
+{"id":"r05","question":"What is the difference between useClass and useExisting providers?","expectedSourceIds":["fundamentals/dependency-injection"],"answerable":true,"tags":["identifier"]}
+{"id":"r06","question":"How do I inject a value that is registered under a string token?","expectedSourceIds":["fundamentals/dependency-injection"],"answerable":true,"tags":["paraphrase"]}
+{"id":"r07","question":"How do I make a module global so I do not import it everywhere?","expectedSourceIds":["modules"],"answerable":true,"tags":["paraphrase"]}
+{"id":"r08","question":"What is a dynamic module and how do I write a forRoot method?","expectedSourceIds":["fundamentals/dynamic-modules"],"answerable":true,"tags":["identifier"]}
+{"id":"r09","question":"How do I apply middleware only to specific routes of a module?","expectedSourceIds":["middlewares"],"answerable":true,"tags":["basic"]}
+{"id":"r10","question":"Can I write middleware as a plain function instead of a class?","expectedSourceIds":["middlewares"],"answerable":true,"tags":["paraphrase"]}
+{"id":"r11","question":"How do I create a custom exception filter that catches HttpException?","expectedSourceIds":["exception-filters"],"answerable":true,"tags":["identifier"]}
+{"id":"r12","question":"How do I validate a request body with class-validator and ValidationPipe?","expectedSourceIds":["application/validation","pipes"],"answerable":true,"tags":["multi-page","identifier"]}
+{"id":"r13","question":"How can I turn a route parameter string into an integer automatically?","expectedSourceIds":["pipes"],"answerable":true,"tags":["paraphrase"]}
+{"id":"r14","question":"How do I write a guard that checks the roles of the current user?","expectedSourceIds":["guards","security/authorization"],"answerable":true,"tags":["multi-page"]}
+{"id":"r15","question":"How do I bind a guard globally for the whole application?","expectedSourceIds":["guards"],"answerable":true,"tags":["basic"]}
+{"id":"r16","question":"What can an interceptor do before and after a handler runs?","expectedSourceIds":["interceptors"],"answerable":true,"tags":["paraphrase"]}
+{"id":"r17","question":"How do I create a custom parameter decorator?","expectedSourceIds":["custom-decorators"],"answerable":true,"tags":["basic"]}
+{"id":"r18","question":"How do I read route metadata with Reflector from the ExecutionContext?","expectedSourceIds":["fundamentals/execution-context","guards"],"answerable":true,"tags":["multi-page","identifier"]}
+{"id":"r19","question":"In what order do OnModuleInit and OnApplicationShutdown hooks run?","expectedSourceIds":["fundamentals/lifecycle-events"],"answerable":true,"tags":["identifier"]}
+{"id":"r20","question":"How do I create a request-scoped provider?","expectedSourceIds":["fundamentals/provider-scopes"],"answerable":true,"tags":["basic"]}
+{"id":"r21","question":"How do I resolve a circular dependency between two providers with forwardRef?","expectedSourceIds":["fundamentals/circular-dependency"],"answerable":true,"tags":["identifier"]}
+{"id":"r22","question":"Is it possible to load modules lazily on demand?","expectedSourceIds":["fundamentals/lazy-loading-modules"],"answerable":true,"tags":["paraphrase"]}
+{"id":"r23","question":"How do I write a unit test with Test.createTestingModule?","expectedSourceIds":["fundamentals/unit-testing"],"answerable":true,"tags":["identifier"]}
+{"id":"r24","question":"How do I load environment variables with ConfigModule?","expectedSourceIds":["application/configuration"],"answerable":true,"tags":["identifier"]}
+{"id":"r25","question":"How do I enable CORS in a Nest application?","expectedSourceIds":["security/cors"],"answerable":true,"tags":["basic"]}
+{"id":"r26","question":"How do I add security headers with Helmet?","expectedSourceIds":["security/helmet"],"answerable":true,"tags":["basic"]}
+{"id":"r27","question":"How do I protect my endpoints from brute force attacks with a request limiter?","expectedSourceIds":["security/rate-limiting"],"answerable":true,"tags":["paraphrase"]}
+{"id":"r28","question":"How do I hash and compare passwords with bcrypt?","expectedSourceIds":["security/encryption-hashing"],"answerable":true,"tags":["basic"]}
+{"id":"r29","question":"How do I implement JWT authentication with a sign-in endpoint?","expectedSourceIds":["security/authentication"],"answerable":true,"tags":["multi-page"]}
+{"id":"r30","question":"How do I hide the password field when returning an entity, using ClassSerializerInterceptor?","expectedSourceIds":["application/serialization"],"answerable":true,"tags":["identifier"]}
+{"id":"r31","question":"How do I run a cron job on a schedule?","expectedSourceIds":["application/task-scheduling"],"answerable":true,"tags":["basic"]}
+{"id":"r32","question":"How do I emit and listen to events with the event emitter?","expectedSourceIds":["application/events"],"answerable":true,"tags":["basic"]}
+{"id":"r33","question":"How do I send Server-Sent Events from a controller?","expectedSourceIds":["http/server-sent-events"],"answerable":true,"tags":["basic"]}
+{"id":"r34","question":"How do I upload a file with FileInterceptor?","expectedSourceIds":["http/file-upload"],"answerable":true,"tags":["identifier"]}
+{"id":"r35","question":"How do I version my API through the URI?","expectedSourceIds":["http/versioning"],"answerable":true,"tags":["paraphrase"]}
+{"id":"r36","question":"How do I cache responses with the CacheInterceptor?","expectedSourceIds":["data/caching"],"answerable":true,"tags":["identifier"]}
+{"id":"r37","question":"How do I create a WebSocket gateway and handle messages with SubscribeMessage?","expectedSourceIds":["websockets/gateways"],"answerable":true,"tags":["identifier"]}
+{"id":"r38","question":"How do I expose a health check endpoint for my service?","expectedSourceIds":["reliability/terminus"],"answerable":true,"tags":["paraphrase"]}
+{"id":"r39","question":"How do I generate OpenAPI documentation with SwaggerModule?","expectedSourceIds":["openapi/introduction"],"answerable":true,"tags":["identifier"]}
+{"id":"r40","question":"In which order do middleware, guards, interceptors and pipes run during a request?","expectedSourceIds":["faq/request-lifecycle"],"answerable":true,"tags":["multi-page"]}
+{"id":"r41","question":"How do I add a global prefix to all routes?","expectedSourceIds":["faq/global-prefix"],"answerable":true,"tags":["basic"]}
+{"id":"r42","question":"How do I read and set cookies in a request handler?","expectedSourceIds":["http/cookies"],"answerable":true,"tags":["basic"]}
+{"id":"r43","question":"How do command handlers work in the CQRS module?","expectedSourceIds":["recipes/cqrs"],"answerable":true,"tags":["identifier"]}
+{"id":"r44","question":"How do I implement a Passport local strategy?","expectedSourceIds":["recipes/passport","security/authentication"],"answerable":true,"tags":["multi-page"]}
+{"id":"r45","question":"How do I share request context across services with AsyncLocalStorage?","expectedSourceIds":["recipes/async-local-storage"],"answerable":true,"tags":["identifier"]}
+{"id":"r46","question":"How do I compress HTTP responses with gzip?","expectedSourceIds":["http/compression"],"answerable":true,"tags":["basic"]}
+{"id":"r47","question":"How do I create a microservice that communicates over TCP?","expectedSourceIds":["microservices/basics"],"answerable":true,"tags":["basic"]}
+{"id":"r48","question":"How do I use TypeORM entities and repositories in a service?","expectedSourceIds":["data/typeorm"],"answerable":true,"tags":["identifier"]}
+{"id":"r49","question":"How do I stream a file back to the client with StreamableFile?","expectedSourceIds":["http/file-upload","http/streaming-responses"],"answerable":true,"tags":["identifier","multi-page"]}
+{"id":"r50","question":"How do I find all providers that carry a custom metadata decorator using the discovery service?","expectedSourceIds":["fundamentals/discovery-service"],"answerable":true,"tags":["paraphrase"]}
+{"id":"r51","question":"How do I switch to the Fastify adapter for better performance?","expectedSourceIds":["http/performance"],"answerable":true,"tags":["paraphrase"]}
+{"id":"r52","question":"How do I keep user sessions with express-session?","expectedSourceIds":["http/sessions"],"answerable":true,"tags":["basic"]}
+{"id":"r53","question":"How do I protect my application against CSRF attacks?","expectedSourceIds":["security/csrf"],"answerable":true,"tags":["basic"]}
+{"id":"r54","question":"How do I customise the built-in Logger and its log levels?","expectedSourceIds":["application/logger"],"answerable":true,"tags":["basic"]}
+{"id":"r55","question":"How do I get a standalone application context without starting an HTTP server?","expectedSourceIds":["application-context"],"answerable":true,"tags":["paraphrase"]}
+{"id":"r56","question":"How do I retrieve a provider dynamically at runtime with ModuleRef?","expectedSourceIds":["fundamentals/module-reference"],"answerable":true,"tags":["identifier"]}
+{"id":"r57","question":"How do I create an asynchronous provider that connects to a database before the app starts?","expectedSourceIds":["fundamentals/async-components"],"answerable":true,"tags":["paraphrase"]}
+{"id":"r58","question":"How do I scaffold a brand new project with the Nest CLI?","expectedSourceIds":["first-steps"],"answerable":true,"tags":["basic"]}
+{"id":"r59","question":"What is a guard?","expectedSourceIds":["guards"],"answerable":true,"tags":["short"]}
+{"id":"r60","question":"What are pipes?","expectedSourceIds":["pipes"],"answerable":true,"tags":["short"]}
+{"id":"r61","question":"How do modules work?","expectedSourceIds":["modules"],"answerable":true,"tags":["short"]}
+{"id":"r62","question":"What is a provider?","expectedSourceIds":["components","fundamentals/dependency-injection"],"answerable":true,"tags":["short"]}
+{"id":"r63","question":"Explain dependency injection","expectedSourceIds":["fundamentals/dependency-injection","components"],"answerable":true,"tags":["short"]}
+{"id":"r64","question":"How do I use interceptors?","expectedSourceIds":["interceptors"],"answerable":true,"tags":["short"]}
+{"id":"r65","question":"What are exception filters?","expectedSourceIds":["exception-filters"],"answerable":true,"tags":["short"]}
+{"id":"r66","question":"How do middlewares work?","expectedSourceIds":["middlewares"],"answerable":true,"tags":["short"]}
+{"id":"r67","question":"What is a controller?","expectedSourceIds":["controllers"],"answerable":true,"tags":["short"]}
+{"id":"r68","question":"How do I test my app?","expectedSourceIds":["fundamentals/unit-testing"],"answerable":true,"tags":["short"]}
+{"id":"r69","question":"How do I handle errors?","expectedSourceIds":["exception-filters"],"answerable":true,"tags":["short"]}
+{"id":"r70","question":"What are lifecycle hooks?","expectedSourceIds":["fundamentals/lifecycle-events"],"answerable":true,"tags":["short"]}
+{"id":"r71","question":"How do I configure my app?","expectedSourceIds":["application/configuration"],"answerable":true,"tags":["short"]}
+{"id":"r72","question":"How do I use WebSockets?","expectedSourceIds":["websockets/gateways"],"answerable":true,"tags":["short"]}
+{"id":"r73","question":"How do I authenticate users?","expectedSourceIds":["security/authentication"],"answerable":true,"tags":["short"]}
+{"id":"o01","question":"What is the capital of France?","expectedSourceIds":[],"answerable":false,"tags":["off-topic"]}
+{"id":"o02","question":"Write me a short poem about the sea.","expectedSourceIds":[],"answerable":false,"tags":["off-topic"]}
+{"id":"o03","question":"How do I bake a loaf of sourdough bread?","expectedSourceIds":[],"answerable":false,"tags":["off-topic"]}
+{"id":"o04","question":"Who won the football world cup in 2018?","expectedSourceIds":[],"answerable":false,"tags":["off-topic"]}
+{"id":"o05","question":"What will the weather be like in Lisbon tomorrow?","expectedSourceIds":[],"answerable":false,"tags":["off-topic"]}
+{"id":"o06","question":"How do I train a neural network with PyTorch?","expectedSourceIds":[],"answerable":false,"tags":["off-topic"]}
+{"id":"o07","question":"Explain how React hooks like useState work.","expectedSourceIds":[],"answerable":false,"tags":["other-framework"]}
+{"id":"o08","question":"How do I run Django database migrations?","expectedSourceIds":[],"answerable":false,"tags":["other-framework"]}
+{"id":"o09","question":"How do I deploy a Spring Boot application to a Kubernetes cluster?","expectedSourceIds":[],"answerable":false,"tags":["other-framework"]}
+{"id":"o10","question":"What is quantum entanglement?","expectedSourceIds":[],"answerable":false,"tags":["off-topic"]}
+{"id":"o11","question":"How much is 100 US dollars in euros today?","expectedSourceIds":[],"answerable":false,"tags":["off-topic"]}
+{"id":"o12","question":"How do I implement GraphQL schema federation with a gateway?","expectedSourceIds":[],"answerable":false,"tags":["near-topic"]}
+{"id":"o13","question":"How do I tune Kafka consumer group rebalancing?","expectedSourceIds":[],"answerable":false,"tags":["near-topic"]}
+{"id":"o14","question":"How do I configure Redis Sentinel failover for my cache cluster?","expectedSourceIds":[],"answerable":false,"tags":["near-topic"]}

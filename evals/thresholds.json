@@ -1,0 +1,7 @@
+{
+  "minRecallAt3": 0.9,
+  "minRecallAt5": 0.95,
+  "minMrr": 0.8,
+  "minAbstentionAccuracy": 0.25,
+  "maxFalseRefusalRate": 0.05
+}

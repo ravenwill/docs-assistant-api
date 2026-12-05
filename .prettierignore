@@ -3,4 +3,5 @@ coverage
 node_modules
 corpus
 contract-fixtures
+evals/results
 package-lock.json

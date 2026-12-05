@@ -1,0 +1,351 @@
+{
+  "name": "nestjs-docs",
+  "title": "NestJS documentation (subset)",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/nestjs/docs.nestjs.com/blob/master/LICENSE",
+  "attribution": "Copyright (c) Kamil Myśliwiec and the NestJS contributors. Documentation source from github.com/nestjs/docs.nestjs.com, used under the MIT License. This project is not affiliated with or endorsed by NestJS.",
+  "upstreamUrl": "https://github.com/nestjs/docs.nestjs.com",
+  "upstreamCommit": "aff27a725e8f581bee307230b071b89d96435405",
+  "builtAt": "2026-12-04T00:00:00.000Z",
+  "documents": 56,
+  "chunks": 1126,
+  "chunkMaxChars": 1500,
+  "sources": [
+    {
+      "id": "application-context",
+      "title": "Standalone applications",
+      "url": "https://docs.nestjs.com/application-context",
+      "chunkCount": 7
+    },
+    {
+      "id": "application/configuration",
+      "title": "Configuration",
+      "url": "https://docs.nestjs.com/application/configuration",
+      "chunkCount": 33
+    },
+    {
+      "id": "application/events",
+      "title": "Events",
+      "url": "https://docs.nestjs.com/application/events",
+      "chunkCount": 12
+    },
+    {
+      "id": "application/logger",
+      "title": "Logger",
+      "url": "https://docs.nestjs.com/application/logger",
+      "chunkCount": 36
+    },
+    {
+      "id": "application/serialization",
+      "title": "Serialization",
+      "url": "https://docs.nestjs.com/application/serialization",
+      "chunkCount": 16
+    },
+    {
+      "id": "application/task-scheduling",
+      "title": "Task scheduling",
+      "url": "https://docs.nestjs.com/application/task-scheduling",
+      "chunkCount": 18
+    },
+    {
+      "id": "application/validation",
+      "title": "Validation",
+      "url": "https://docs.nestjs.com/application/validation",
+      "chunkCount": 29
+    },
+    {
+      "id": "components",
+      "title": "Providers",
+      "url": "https://docs.nestjs.com/components",
+      "chunkCount": 11
+    },
+    {
+      "id": "controllers",
+      "title": "Controllers",
+      "url": "https://docs.nestjs.com/controllers",
+      "chunkCount": 32
+    },
+    {
+      "id": "custom-decorators",
+      "title": "Custom route decorators",
+      "url": "https://docs.nestjs.com/custom-decorators",
+      "chunkCount": 7
+    },
+    {
+      "id": "data/caching",
+      "title": "Caching",
+      "url": "https://docs.nestjs.com/data/caching",
+      "chunkCount": 16
+    },
+    {
+      "id": "data/typeorm",
+      "title": "TypeORM",
+      "url": "https://docs.nestjs.com/data/typeorm",
+      "chunkCount": 23
+    },
+    {
+      "id": "exception-filters",
+      "title": "Exception filters",
+      "url": "https://docs.nestjs.com/exception-filters",
+      "chunkCount": 21
+    },
+    {
+      "id": "faq/global-prefix",
+      "title": "Global prefix",
+      "url": "https://docs.nestjs.com/faq/global-prefix",
+      "chunkCount": 2
+    },
+    {
+      "id": "faq/request-lifecycle",
+      "title": "Request lifecycle",
+      "url": "https://docs.nestjs.com/faq/request-lifecycle",
+      "chunkCount": 7
+    },
+    {
+      "id": "first-steps",
+      "title": "First steps",
+      "url": "https://docs.nestjs.com/first-steps",
+      "chunkCount": 17
+    },
+    {
+      "id": "fundamentals/async-components",
+      "title": "Asynchronous providers",
+      "url": "https://docs.nestjs.com/fundamentals/async-components",
+      "chunkCount": 2
+    },
+    {
+      "id": "fundamentals/circular-dependency",
+      "title": "Circular dependency",
+      "url": "https://docs.nestjs.com/fundamentals/circular-dependency",
+      "chunkCount": 4
+    },
+    {
+      "id": "fundamentals/dependency-injection",
+      "title": "Custom providers",
+      "url": "https://docs.nestjs.com/fundamentals/dependency-injection",
+      "chunkCount": 17
+    },
+    {
+      "id": "fundamentals/discovery-service",
+      "title": "Discovery service",
+      "url": "https://docs.nestjs.com/fundamentals/discovery-service",
+      "chunkCount": 6
+    },
+    {
+      "id": "fundamentals/dynamic-modules",
+      "title": "Dynamic modules",
+      "url": "https://docs.nestjs.com/fundamentals/dynamic-modules",
+      "chunkCount": 24
+    },
+    {
+      "id": "fundamentals/execution-context",
+      "title": "Execution context",
+      "url": "https://docs.nestjs.com/fundamentals/execution-context",
+      "chunkCount": 12
+    },
+    {
+      "id": "fundamentals/lazy-loading-modules",
+      "title": "Lazy loading modules",
+      "url": "https://docs.nestjs.com/fundamentals/lazy-loading-modules",
+      "chunkCount": 6
+    },
+    {
+      "id": "fundamentals/lifecycle-events",
+      "title": "Lifecycle Events",
+      "url": "https://docs.nestjs.com/fundamentals/lifecycle-events",
+      "chunkCount": 10
+    },
+    {
+      "id": "fundamentals/module-reference",
+      "title": "Module reference",
+      "url": "https://docs.nestjs.com/fundamentals/module-reference",
+      "chunkCount": 7
+    },
+    {
+      "id": "fundamentals/provider-scopes",
+      "title": "Injection scopes",
+      "url": "https://docs.nestjs.com/fundamentals/provider-scopes",
+      "chunkCount": 14
+    },
+    {
+      "id": "fundamentals/unit-testing",
+      "title": "Testing",
+      "url": "https://docs.nestjs.com/fundamentals/unit-testing",
+      "chunkCount": 21
+    },
+    {
+      "id": "guards",
+      "title": "Guards",
+      "url": "https://docs.nestjs.com/guards",
+      "chunkCount": 13
+    },
+    {
+      "id": "http/compression",
+      "title": "Compression",
+      "url": "https://docs.nestjs.com/http/compression",
+      "chunkCount": 4
+    },
+    {
+      "id": "http/cookies",
+      "title": "Cookies",
+      "url": "https://docs.nestjs.com/http/cookies",
+      "chunkCount": 19
+    },
+    {
+      "id": "http/file-upload",
+      "title": "File upload and streaming",
+      "url": "https://docs.nestjs.com/http/file-upload",
+      "chunkCount": 40
+    },
+    {
+      "id": "http/performance",
+      "title": "HTTP adapters",
+      "url": "https://docs.nestjs.com/http/performance",
+      "chunkCount": 26
+    },
+    {
+      "id": "http/server-sent-events",
+      "title": "Server-Sent Events",
+      "url": "https://docs.nestjs.com/http/server-sent-events",
+      "chunkCount": 10
+    },
+    {
+      "id": "http/sessions",
+      "title": "Session",
+      "url": "https://docs.nestjs.com/http/sessions",
+      "chunkCount": 6
+    },
+    {
+      "id": "http/streaming-responses",
+      "title": "Streaming responses",
+      "url": "https://docs.nestjs.com/http/streaming-responses",
+      "chunkCount": 15
+    },
+    {
+      "id": "http/versioning",
+      "title": "Versioning",
+      "url": "https://docs.nestjs.com/http/versioning",
+      "chunkCount": 14
+    },
+    {
+      "id": "interceptors",
+      "title": "Interceptors",
+      "url": "https://docs.nestjs.com/interceptors",
+      "chunkCount": 14
+    },
+    {
+      "id": "introduction",
+      "title": "Introduction",
+      "url": "https://docs.nestjs.com/introduction",
+      "chunkCount": 4
+    },
+    {
+      "id": "microservices/basics",
+      "title": "Overview",
+      "url": "https://docs.nestjs.com/microservices/basics",
+      "chunkCount": 36
+    },
+    {
+      "id": "middlewares",
+      "title": "Middleware",
+      "url": "https://docs.nestjs.com/middlewares",
+      "chunkCount": 13
+    },
+    {
+      "id": "modules",
+      "title": "Modules",
+      "url": "https://docs.nestjs.com/modules",
+      "chunkCount": 16
+    },
+    {
+      "id": "openapi/introduction",
+      "title": "Introduction",
+      "url": "https://docs.nestjs.com/openapi/introduction",
+      "chunkCount": 19
+    },
+    {
+      "id": "pipes",
+      "title": "Pipes",
+      "url": "https://docs.nestjs.com/pipes",
+      "chunkCount": 22
+    },
+    {
+      "id": "recipes/async-local-storage",
+      "title": "Async Local Storage",
+      "url": "https://docs.nestjs.com/recipes/async-local-storage",
+      "chunkCount": 16
+    },
+    {
+      "id": "recipes/cqrs",
+      "title": "CQRS",
+      "url": "https://docs.nestjs.com/recipes/cqrs",
+      "chunkCount": 28
+    },
+    {
+      "id": "recipes/passport",
+      "title": "Passport (authentication)",
+      "url": "https://docs.nestjs.com/recipes/passport",
+      "chunkCount": 35
+    },
+    {
+      "id": "reliability/terminus",
+      "title": "Health checks",
+      "url": "https://docs.nestjs.com/reliability/terminus",
+      "chunkCount": 40
+    },
+    {
+      "id": "security/authentication",
+      "title": "Authentication",
+      "url": "https://docs.nestjs.com/security/authentication",
+      "chunkCount": 189
+    },
+    {
+      "id": "security/authorization",
+      "title": "Authorization",
+      "url": "https://docs.nestjs.com/security/authorization",
+      "chunkCount": 62
+    },
+    {
+      "id": "security/cors",
+      "title": "CORS",
+      "url": "https://docs.nestjs.com/security/cors",
+      "chunkCount": 4
+    },
+    {
+      "id": "security/csrf",
+      "title": "CSRF Protection",
+      "url": "https://docs.nestjs.com/security/csrf",
+      "chunkCount": 17
+    },
+    {
+      "id": "security/encryption-hashing",
+      "title": "Encryption and Hashing",
+      "url": "https://docs.nestjs.com/security/encryption-hashing",
+      "chunkCount": 5
+    },
+    {
+      "id": "security/helmet",
+      "title": "Security headers",
+      "url": "https://docs.nestjs.com/security/helmet",
+      "chunkCount": 15
+    },
+    {
+      "id": "security/rate-limiting",
+      "title": "Rate Limiting",
+      "url": "https://docs.nestjs.com/security/rate-limiting",
+      "chunkCount": 19
+    },
+    {
+      "id": "websockets/gateways",
+      "title": "Gateways",
+      "url": "https://docs.nestjs.com/websockets/gateways",
+      "chunkCount": 13
+    },
+    {
+      "id": "websockets/guards",
+      "title": "Guards",
+      "url": "https://docs.nestjs.com/websockets/guards",
+      "chunkCount": 2
+    }
+  ]
+}

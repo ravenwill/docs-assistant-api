@@ -1,0 +1,14 @@
+{
+  "corpusCommit": "aff27a725e8f581bee307230b071b89d96435405",
+  "topK": 6,
+  "minScore": 4,
+  "metrics": {
+    "answerableCases": 73,
+    "unanswerableCases": 14,
+    "recallAt3": 0.9178,
+    "recallAt5": 0.9726,
+    "mrr": 0.8189,
+    "abstentionAccuracy": 0.2857,
+    "falseRefusalRate": 0.0274
+  }
+}

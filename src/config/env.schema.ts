@@ -68,6 +68,7 @@ export const envSchema = z
     DAILY_BUDGET_USD: nonNegativeNumber(5),
     CORPUS_DIR: z.string().min(1).default('./corpus'),
     RETRIEVAL_TOP_K: positiveInt(6),
+    // Calibrated with `npm run eval:retrieval` (see evals/results/retrieval-latest.md).
     RETRIEVAL_MIN_SCORE: nonNegativeNumber(4),
     CHUNK_MAX_CHARS: positiveInt(1500),
     MAX_MESSAGES: positiveInt(10),
