@@ -55,7 +55,7 @@ Portfolio purpose: demonstrate AI-architecture judgment (grounding, refusal, eva
 ### Out of scope
 
 - Everything in the non-goals above.
-- Proprietary or employer/client content of any kind. Corpus must be public and openly licensed, with attribution and license recorded.
+- Proprietary content, and any employer or client content, of any kind. Corpus must be public and openly licensed, with attribution and license recorded.
 - Analytics on end users, cookies beyond what is strictly needed, any PII storage.
 
 ## 5. User stories and acceptance criteria
