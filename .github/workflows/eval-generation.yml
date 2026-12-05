@@ -1,0 +1,55 @@
+name: Generation eval
+
+# Costs money, so it never runs on pull requests (forks cannot read secrets anyway).
+on:
+  workflow_dispatch:
+    inputs:
+      max_cases:
+        description: Maximum number of cases to run
+        default: '36'
+      max_usd:
+        description: Stop when the estimated cost reaches this many USD
+        default: '1'
+  schedule:
+    - cron: '23 5 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  generation-eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - name: Skip when the secret is not configured
+        id: gate
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "::notice::ANTHROPIC_API_KEY is not set; skipping the generation eval."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.run == 'true'
+      - uses: actions/setup-node@v4
+        if: steps.gate.outputs.run == 'true'
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - if: steps.gate.outputs.run == 'true'
+        run: npm ci && npm run build
+      - if: steps.gate.outputs.run == 'true'
+        run: npm run eval:generation
+        env:
+          LLM_MODE: live
+          EVAL_MAX_CASES: ${{ inputs.max_cases || '36' }}
+          EVAL_MAX_USD: ${{ inputs.max_usd || '1' }}
+      - uses: actions/upload-artifact@v4
+        if: steps.gate.outputs.run == 'true' && always()
+        with:
+          name: generation-eval-report
+          path: evals/results/generation-latest.md
+          if-no-files-found: ignore
