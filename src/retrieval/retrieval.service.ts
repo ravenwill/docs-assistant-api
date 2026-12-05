@@ -5,6 +5,7 @@ import type { AppConfig } from '../config/env.schema.js';
 import { APP_CONFIG } from '../config/tokens.js';
 import { Bm25Retriever } from './bm25.js';
 import { loadCorpus } from './corpus-loader.js';
+import { interleaveHits } from '../chat/query-builder.js';
 import type { Manifest, ScoredChunk } from './types.js';
 
 export interface RetrievalOutcome {
@@ -58,5 +59,27 @@ export class RetrievalService implements OnModuleInit {
     const startedAt = this.clock.now();
     const { hits, topScore } = this.retriever.search(query, k);
     return { hits, topScore, retrievalMs: this.clock.now() - startedAt };
+  }
+
+  /**
+   * Retrieval for a conversation. For a follow-up the combined query (with the previous question)
+   * keeps the context, but the earlier topic can drown a short new one ("what about pipes?"), so
+   * the short question is also searched alone and the two rankings are interleaved. The short
+   * search only counts when it clears the score gate by itself.
+   */
+  searchConversation(
+    standalone: string,
+    combined: string,
+    k: number = this.config.RETRIEVAL_TOP_K,
+  ): RetrievalOutcome {
+    const withContext = this.search(combined, k);
+    if (standalone === combined) return withContext;
+    const alone = this.search(standalone, k);
+    if (alone.topScore < this.config.RETRIEVAL_MIN_SCORE) return withContext;
+    return {
+      hits: interleaveHits(alone.hits, withContext.hits, k),
+      topScore: Math.max(alone.topScore, withContext.topScore),
+      retrievalMs: alone.retrievalMs + withContext.retrievalMs,
+    };
   }
 }

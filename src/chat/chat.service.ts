@@ -21,7 +21,7 @@ import { PRICING, type PricingTable } from '../usage/pricing.js';
 import type { UsageRecord } from '../usage/summary.js';
 import { UsageTracker } from '../usage/usage-tracker.js';
 import type { ChatMessage } from './chat.schema.js';
-import { buildRetrievalQuery } from './query-builder.js';
+import { buildRetrievalQuery, buildStandaloneQuery } from './query-builder.js';
 import { REFUSAL_TEXT } from './refusal.js';
 import { makeSnippet } from './snippet.js';
 import type { RetrievalSource, SseEvent } from './sse-events.js';
@@ -74,7 +74,7 @@ export class ChatService {
     }
 
     const query = buildRetrievalQuery(messages);
-    const result = this.retrieval.search(query, this.config.RETRIEVAL_TOP_K);
+    const result = this.retrieval.searchConversation(buildStandaloneQuery(messages), query);
     const gated = result.hits.length === 0 || result.topScore < this.config.RETRIEVAL_MIN_SCORE;
     const sources: RetrievalSource[] = gated
       ? []
