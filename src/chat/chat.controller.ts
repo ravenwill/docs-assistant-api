@@ -5,6 +5,7 @@ import { AppError, toEnvelope } from '../common/errors.js';
 import { ZodValidationPipe } from '../common/zod-validation.pipe.js';
 import type { AppConfig } from '../config/env.schema.js';
 import { APP_CONFIG } from '../config/tokens.js';
+import { BudgetGuard, RateLimitBucket } from '../rate-limit/rate-limit.guard.js';
 import { buildChatRequestSchema } from './chat.schema.js';
 import { ChatService } from './chat.service.js';
 import { JsonContentTypeGuard } from './content-type.guard.js';
@@ -27,7 +28,8 @@ export class ChatController {
   }
 
   @Post()
-  @UseGuards(JsonContentTypeGuard)
+  @RateLimitBucket('chat')
+  @UseGuards(BudgetGuard, JsonContentTypeGuard)
   async create(@Body() raw: unknown, @Res() res: Response): Promise<void> {
     // Validation runs before any SSE byte, so failures are normal JSON errors (contract 5.6).
     const body = this.validator.transform(raw);

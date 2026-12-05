@@ -8,8 +8,11 @@ import { AppConfigModule } from './config/config.module.js';
 import type { AppConfig } from './config/env.schema.js';
 import { APP_CONFIG } from './config/tokens.js';
 import { HealthModule } from './health/health.module.js';
+import { LlmModule } from './llm/llm.module.js';
+import { RateLimitModule } from './rate-limit/rate-limit.module.js';
 import { RetrievalModule } from './retrieval/retrieval.module.js';
 import { SourcesModule } from './sources/sources.module.js';
+import { UsageModule } from './usage/usage.module.js';
 
 @Module({
   imports: [
@@ -46,6 +49,9 @@ import { SourcesModule } from './sources/sources.module.js';
       }),
     }),
     RetrievalModule,
+    UsageModule,
+    LlmModule,
+    RateLimitModule,
     HealthModule,
     SourcesModule,
     ChatModule,

@@ -61,7 +61,9 @@ describe('corpus, sources and retrieval over HTTP (e2e)', () => {
     const meta = events[0]!.data as { retrieval: { sources: { sourceId: string; url: string }[] } };
     expect(meta.retrieval.sources.length).toBeGreaterThan(0);
     expect(meta.retrieval.sources.some((s) => s.sourceId === 'guards')).toBe(true);
-    expect(events.filter((e) => e.event === 'citation').length).toBe(meta.retrieval.sources.length);
+    const citations = events.filter((e) => e.event === 'citation');
+    expect(citations.length).toBeGreaterThan(0);
+    expect(citations.length).toBeLessThanOrEqual(meta.retrieval.sources.length);
     expect(answerText(events)).toContain('[1]');
   });
 

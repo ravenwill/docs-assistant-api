@@ -1,0 +1,15 @@
+{
+  "version": "2026-12-04",
+  "currency": "USD",
+  "verifiedAt": "2026-12-04",
+  "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+  "notes": "Prices per million tokens for Claude Sonnet 5.5, read from the Anthropic pricing page on the verification date. Cache write is the 5-minute price. The pricing page does not list API model ids, so the id claude-sonnet-5-5 comes from the project architecture and should be confirmed against the Anthropic models overview. Re-verify before relying on cost figures; they are estimates, not billing data.",
+  "models": {
+    "claude-sonnet-5-5": {
+      "inputPerMTok": 2,
+      "outputPerMTok": 10,
+      "cacheReadPerMTok": 0.1,
+      "cacheWritePerMTok": 2.5
+    }
+  }
+}
