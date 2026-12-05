@@ -1,0 +1,11 @@
+title = "docs-assistant-api gitleaks config"
+
+[extend]
+useDefault = true
+
+# The vendored NestJS documentation contains example tokens and otpauth URIs
+# (security/authentication.md, recipes/passport.md). They are documentation
+# samples, not secrets, and would otherwise fail the CI secret scan.
+[[allowlists]]
+description = "Vendored upstream documentation examples"
+paths = ['''corpus/nestjs-docs/.*''', '''corpus/chunks\.json''']
